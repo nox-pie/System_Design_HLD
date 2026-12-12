@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/HLD_system_design_course.html"
+    }
+  ]
+}
